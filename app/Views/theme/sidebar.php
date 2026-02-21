@@ -95,7 +95,7 @@ body.dark-mode .main-sidebar .nav-link:hover {
     </li>
     <li class="nav-item">
       <a href="<?= base_url('person') ?>" class="nav-link <?= is_active(1, 'person') ?>">
-        <i class="nav-icon fas fa-user-friends"></i>
+        <i class="nav-icon fas fa-users"></i>
         <p>Person</p>
       </a>
     </li>
